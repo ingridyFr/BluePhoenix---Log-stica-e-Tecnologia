@@ -1,0 +1,1231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+
+
+.body-login {
+
+    background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.body-cadastro { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-sucessoCadas { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-codigo { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-senha { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-senhaSuce { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-rastre { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-resultadoRastre { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-envio { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-sucessoEnvio { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.body-perfil { background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+
+.login-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+    background-size: 100% 100%;
+  background-position: 0px;
+  padding: 40px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  height: 525px;
+}
+
+.body-home{ background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+  .body-esqueciSenha {background-color: black 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
+
+.logo img {
+  width: 150px;
+  height: 130px;
+  filter: drop-shadow(0 0 0.50px black);
+
+}
+
+.logo p {
+  color: #ccc;
+  font-size: 0.9em;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+label {
+  color: #fff;
+  text-align: left;
+  font-size: 18px;
+}
+
+input {
+  background: #fff;
+  border: none;
+  border-radius: 32px;
+  padding: 13px 15px;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.forgot {
+  
+  color: #577FCA;
+  text-align: right;
+  font-size: 15px;
+  margin-bottom: 15px;
+  text-decoration: underline;
+  margin-right: 100px;
+  text-shadow: black;
+  filter: drop-shadow(0 0 0.50px black);
+}
+
+.btn-login:hover {
+  background: #a64ff0;
+}
+
+.register {
+  color: #ccc;
+  font-size: 0.85em;
+   filter: drop-shadow(0 0 0.4px black);
+}
+
+.register a {
+  color: #b766ff;
+  text-decoration: none;
+}
+
+span {
+    color: #577FCA;
+}
+
+.lala {
+    font-size: 23px;
+    text-decoration: underline;
+    margin-top: 18px;
+}
+
+/* Container principal com fundo */
+.cadastro-conteiner {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Caixa cinza do formulário */
+.BlaBla {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 30px 35px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  margin-top: 40px;
+  margin-left: 10px;
+}
+
+/* Título LOGIN */
+.P-Login {
+   font-size: 30px;
+  color: #A80FBF;
+  margin-bottom: 20px;
+  font-family: 'Koulen', sans-serif;
+  letter-spacing: 1px
+}
+
+/* Labels */
+.cadastro label {
+  display: block;
+  color: #1E1E1E;
+  font-size: 15px;
+  text-align: left;
+  margin-bottom: 5px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Campos de entrada */
+.cadastro input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  margin-bottom: 18px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Botão CADASTRAR */
+.btn-cadastrar {
+  background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 21px;
+  width: 90%;
+  height: 50px;
+  font-size: 28px;
+  cursor: pointer;
+  font-family: 'Koulen', sans-serif;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-left: 10px;
+}
+
+
+
+.btn-login {
+    background: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+  transition: 0.3s;
+  font-size: 30px;
+  width: 162px;
+  margin-left: 50px;
+}
+
+.btn-cadastrar:hover {
+  background-color: #8c00a5;
+}
+
+/* Container principal */
+.esqueci-senha-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+  background-size: 100% 100%;
+}
+
+/* Caixa cinza central */
+.esqueci-box {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 30px 35px;
+  width: 280px;
+  height: 400px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Título principal */
+.titulo-esqueci {
+  font-family: 'Koulen', sans-serif;
+  font-size: 23px;
+  color: #A80FBF;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+  margin-top: 35px;
+  
+}
+
+/* Texto de instrução */
+.texto-info {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #1E1E1E;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+/* Label */
+.esqueci-form label {
+  display: block;
+  text-align: left;
+  font-size: 15px;
+  color: #1E1E1E;
+  margin-bottom: 5px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Campo de email */
+.esqueci-form input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 18px;
+}
+
+/* Botão ENVIAR */
+.btn-enviar {
+  background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  width: 80%;
+  height: 50px;
+  font-size: 25px;
+  font-family: 'Koulen', sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 1px;
+  margin-left: 16px;
+}
+
+.btn-enviar:hover {
+  background-color: #8c00a5;
+}
+
+
+/* Container principal com fundo */
+.sucesso-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: 100% 100%;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Caixa cinza do conteúdo */
+.sucesso-box {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 40px 35px;
+    width: 280px;
+  height: 400px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Mensagem principal */
+.sucesso-msg {
+  margin-top: 35px;
+  color: #A80FBF;
+  font-family: 'Koulen', sans-serif;
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+/* Texto secundário */
+.sucesso-info {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #1E1E1E;
+  margin-bottom: 30px;
+  margin-top: 40px;
+}
+
+/* Botão VOLTAR */
+.btn-voltar {
+  background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 25px;
+    border-radius: 20px;
+  width: 75%;
+  height: 50px;
+  font-size: 27px;
+  font-family: 'Koulen', sans-serif;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+
+.btn-voltar:hover {
+  background-color: #8c00a5;
+}
+
+/* Container principal com o fundo */
+.codigo-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: 100% 100%;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Caixa cinza arredondada */
+.codigo-box {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 280px;
+  height: 400px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto principal */
+.codigo-texto {
+  font-family: 'Koulen', sans-serif;
+  font-size: 23px;
+  color: #A80FBF;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+/* Inputs do código */
+.codigo-inputs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.codigo-inputs input {
+  width: 40px;
+  height: 38px;
+  border-radius: 10px;
+  border: 2px solid #A80FBF;
+  text-align: center;
+  font-size: 30;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Botão enviar */
+.btn-codigo-enviar {
+  background-color: #A80FBF;
+  color: white;
+  border: none;
+  width: 80%;
+  height: 55px;
+  border-radius: 25px;
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 1px;
+  font-family: 'Koulen', sans-serif;
+}
+
+.btn-codigo-enviar:hover {
+  background-color: #8c00a5;
+}
+
+/* Container com imagem de fundo */
+.alterar-senha-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: 100% 100%;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Caixa cinza */
+.alterar-senha-box {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 40px 35px;
+  width: 280px;
+  height: 400px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+.titulo-alterar-senha {
+  font-family: 'Koulen', sans-serif;
+  font-size: 22px;
+  color: #A80FBF;
+  margin-bottom: 35px;
+}
+
+/* Labels gerais */
+.alterar-senha-form label {
+  display: block;
+  text-align: left;
+  font-size: 15px;
+  color: #1E1E1E;
+  margin-bottom: 5px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Inputs de senha */
+.alterar-senha-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Botão salvar */
+.btn-salvar-senha {
+  background-color: #A80FBF;
+  color: white;
+  border: none;
+  width: 80%;
+  height: 55px;
+  border-radius: 25px;
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 1px;
+  font-family: 'Koulen', sans-serif;
+  margin-top: 10px;
+  margin-left: 18px;
+}
+
+.btn-salvar-senha:hover {
+  background-color: #8c00a5;
+}
+
+/* Tela com fundo e card central */
+.senha-sucesso-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: 100% 100%;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Caixa cinza */
+.senha-sucesso-box {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 40px 35px;
+  width: 280px;
+  height: 400px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Título principal */
+.senha-sucesso-titulo {
+  margin-top: 35px;
+  color: #A80FBF;
+  font-family: 'Koulen', sans-serif;
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+/* Texto secundário */
+.senha-sucesso-info {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #1E1E1E;
+  margin-bottom: 30px;
+  margin-top: 40px;
+}
+
+/* Botão voltar */
+.btn-voltar-senha {
+  background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 19px;
+  width: 75%;
+  height: 50px;
+  font-size: 27px;
+  font-family: 'Koulen', sans-serif;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn-voltar-senha:hover {
+  background-color: #8c00a5;
+}
+
+/* CONTAINER PRINCIPAL */
+.home-container {
+    width: 350px;
+    height: 520px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #D9D9D9;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* HEADER */
+.home-header {
+    background: #9C22C9;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 18px;
+}
+
+.home-logo {
+    width: 80px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.home-menu {
+    width: 28px;
+    cursor: pointer;
+}
+
+
+/* CAPA */
+.home-capa {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+/* TEXTO PRINCIPAL */
+.home-section {
+    text-align: center;
+    padding: 15px;
+}
+
+.home-section h1 {
+    font-size: 21px;
+    font-weight: 800;
+    color: #333;
+    margin: 6px 0 4px 0;
+}
+
+.home-section h1 span {
+    color: #A80FBF;
+}
+
+.home-section p {
+    font-size: 14px;
+    color: #4b4b4b;
+    margin-bottom: 16px;
+}
+
+
+/* CAMPO DE BUSCA */
+.home-search-container {
+    width: 88%;
+    height: 50px;
+    margin: auto;
+    background: #fff;
+    border-radius: 30px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.25);
+}
+
+.home-search-container input {
+    flex: 1;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.home-search-container button {
+    background: #A80FBF;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.home-search-container button.btn-lupa {
+    background: #A80FBF;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;       /* tamanho da lupa emoji */
+    color: white;          /* muda a cor do emoji */
+}
+
+
+
+/* RODAPÉ ROXO */
+.home-footer {
+    height: 22px;
+    width: 100%;
+    margin-top: auto;
+    background: #9C22C9;
+}
+
+
+/* CONTAINER GERAL */
+.rastreamento-container {
+    width: 350px;
+    height: 520px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #D9D9D9;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+.rastre-header {
+    background: #9C22C9;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.rastre-logo {
+    width: 80px;
+    height: 70px;
+    border-radius: 50%;
+}
+.rastre-menu {
+    width: 28px;
+    cursor: pointer;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.rastre-content {
+    padding: 18px;
+    text-align: center;
+}
+
+.rastre-content h1 {
+    font-size: 22px;
+    color: #A80FBF;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.rastre-info {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 18px;
+}
+
+/* CARD */
+.rastre-card {
+    background: #F2F2F2;
+    width: 100%;
+    border-radius: 18px;
+    padding: 20px 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.rastre-card h2 {
+    font-size: 17px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 5px;
+   
+}
+
+.rastre-card p {
+    font-size: 13px;
+    color: #4b4b4b;
+}
+
+/* INPUT */
+.rastre-card input {
+    margin-top: 18px;
+    width: 90%;
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    text-align: center;
+    box-shadow: inset 0px 0px 0px 2px #000000;
+}
+
+/* BOTÃO */
+.rastre-btn {
+    margin-top: 22px;
+    width: 90%;
+    padding: 11px 0;
+    border-radius: 30px;
+    border: none;
+    background: #A80FBF;
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* FOOTER BARRA ROXA */
+.rastre-footer {
+    height: 22px;
+    width: 100%;
+    margin-top: auto;
+    background: #9C22C9;
+}
+
+/* CONTAINER GERAL */
+.resultado-content {
+    padding: 18px;
+    text-align: center;
+    height: 400px;
+}
+
+.resultado-content h1 {
+    font-size: 22px;
+    color: #A80FBF;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+/* CARD */
+.resultado-card {
+    background: #F2F2F2;
+    width: 100%;
+    border-radius: 18px;
+    padding: 20px 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.resultado-card h2 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.resultado-desc {
+    font-size: 13px;
+    color: #4b4b4b;
+    margin-bottom: 18px;
+}
+
+/* PROGRESSO */
+.linha-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.bolinha {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #BDBDBD;
+}
+
+.bolinha.active {
+    background: #A80FBF;
+}
+
+.linha {
+    width: 35px;
+    height: 3px;
+    background: #BDBDBD;
+}
+
+.linha.active {
+    background: #A80FBF;
+}
+
+.linha-status span {
+    font-size: 11px;
+    color: #333;
+}
+
+/* DETALHES */
+.resultado-detalhes {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 18px;
+}
+
+.resultado-detalhes p {
+    margin: 4px 0;
+}
+
+/* BOTÃO */
+.btn-voltar {
+    width: 90%;
+    padding: 11px 0;
+    border-radius: 30px;
+    border: none;
+    background: #A80FBF;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.nao {
+
+  margin-left: 10px;
+}
+
+.envio-container {
+    width: 350px;
+    height: 520px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #D9D9D9;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* RODAPÉ ROXO */
+.footer-pedido {
+    height: 22px;
+    width: 100%;
+    margin-top: auto;
+    background: #9C22C9;
+}
+
+
+
+/* HEADER */
+.topo-envio {
+    background: #9C22C9;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo-envio {
+    width: 80px;
+    height: 70px;
+    border-radius: 50%;
+}
+.menu-envio {
+    width: 28px;
+    cursor: pointer; }
+
+  .titulo-envio {
+     font-family: "koulen", 'Poppins', sans-serif;
+     color: #A80FBF;
+     text-align: center;
+     font-size: 30px;
+     padding: 5px;
+     
+    
+  }
+
+  .form-envio input {
+    width: 290px;
+    height: 35px;
+    margin-left: 25px;
+  }
+
+  .form-envio label {
+    color: #000000;
+    margin-left: 25px;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .form-envio button {
+     background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 21px;
+  width: 45%;
+  height: 50px;
+  font-size: 28px;
+  cursor: pointer;
+  font-family: 'Koulen', sans-serif;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-left: 87px;
+  }
+
+  /* Container principal com fundo */
+.sucesso-envio-container {
+  background-image: url('/img/capa-bluephoenix.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 520px;
+  width: 350px;
+  border-radius: 15px;
+  padding: 20px;
+  margin-left: 10px;
+}
+
+/* Caixa cinza do formulário */
+.envio {
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  padding: 30px 35px;
+  width: 276px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  margin-top: 40px;
+  margin-left: 10px;
+  height: 85%;
+  margin-bottom: 65px;
+  margin-right: 10px;
+  
+}
+
+.envio p {
+   font-size: 20px;
+  color: #A80FBF;
+  margin-top: 20%;
+  margin-bottom: 30px;
+  font-family: 'Koulen', sans-serif;
+
+}
+
+.envio label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #1E1E1E;
+ margin-top: 50%;
+  
+}
+
+.envio button {
+     background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 21px;
+  width: 90%;
+  height: 50px;
+  font-size: 28px;
+  cursor: pointer;
+  font-family: 'Koulen', sans-serif;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-top: 20%;
+ 
+}
+
+  /* CONTAINER PRINCIPAL */
+.perfil-container {
+  width: 350px;
+  height: 520px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #D9D9D9;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* RODAPÉ ROXO */
+.footer-perfil {
+  height: 22px;
+  width: 100%;
+  margin-top: auto;
+  background: #9C22C9;
+}
+
+/* HEADER */
+.header-perfil {
+  background: #9C22C9;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.perfil-logo {
+  width: 80px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.perfil-menu {
+  width: 28px;
+  cursor: pointer;
+}
+
+/* TÍTULO */
+.titulo-perfil {
+  font-family: "koulen", 'Poppins', sans-serif;
+  color: #A80FBF;
+  text-align: center;
+  font-size: 30px;
+  padding: 5px;
+}
+
+/* FOTO */
+.perfil-foto-container {
+  display: flex;
+  justify-content: center;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+
+.perfil-foto {
+  width: 73px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid #A80FBF;
+}
+
+/* CAMPOS */
+.campo-linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #E5E5E5;
+  margin: 8px 20px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.campo-label {
+  font-size: 13px;
+  color: #000000;
+}
+
+.campo-conteudo {
+  color: #555;
+  font-weight: 500;
+}
+
+.Voltar-perfil {
+    background-color: #A80FBF;
+  color: white;
+  border: none;
+  border-radius: 21px;
+  width: 50%;
+  height: 50px;
+  font-size: 28px;
+  cursor: pointer;
+  font-family: 'Koulen', sans-serif;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-left: 80px;
+  margin-top: 20px;
+}

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Blue Phoenix</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Koulen&display=swap" rel="stylesheet">
+  <script src="script/script.js"></script>
+</head>
+<div class="background">
+<body id="body-principal">
+
+  <div id="div-body" class="body-login">
+    <div id="login-container" class="login-container">
+      <div id="login-card" class="login-card">
+        <div id="logo" class="logo">
+          <img id="logo-img" src="/img/logo-bluephoenix.png" alt="Logo Blue Phoenix">
+        </div>
+
+        <form id="form-login">
+          <label id="lbl-usuario" for="usuario">Usuário</label>
+          <input id="usuario" type="text" placeholder="Digite seu usuário" required>
+
+          <label id="lbl-senha" for="senha">Senha</label>
+          <input id="senha" type="password" placeholder="Digite sua senha" required>
+
+          <a id="link-esqueci" href="#" class="forgot">Esqueceu sua senha?</a>
+
+          <button id="btn-login" type="submit" class="btn-login">LOGIN</button>
+
+          <span id="span-register" class="lala">
+            <p id="p-register" class="register">
+              Ou <a id="link-cadastro" href="#"><span id="span-cadastre-se">cadastre-se</span></a> aqui.
+            </p>
+          </span>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-cadastro">
+    <div id="cadastro-container" class="cadastro-conteiner">
+      <div id="div-ah" class="ah">
+        <div id="div-blabla" class="BlaBla">
+
+          <p id="p-login" class="P-Login">cadastro</p>
+
+          <form id="form-cadastro" class="cadastro">
+            <label id="lbl-nome" class="Nome" for="nome-cadastro">Nome Completo:</label>
+            <input id="nome-cadastro" type="text" placeholder="Digite seu nome.">
+
+            <label id="lbl-email" class="Email" for="email-cadastro">Email:</label>
+            <input id="email-cadastro" type="email" placeholder="Digite seu Email">
+
+            <label id="lbl-senha-cadastro" class="Senha" for="senha-cadastro">Senha:</label>
+            <input id="senha-cadastro" type="password" placeholder="********">
+
+            <button id="btn-cadastrar" class="btn-cadastrar" type="submit">CADASTRAR</button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="body-02" class="body-sucessoCadas">
+    <div id="sucesso-container" class="sucesso-container">
+      <div id="sucesso-box" class="sucesso-box">
+        <p id="sucesso-msg" class="sucesso-msg">Seu cadastro foi<br>feito com sucesso!</p>
+        <p id="sucesso-info" class="sucesso-info">Click para ser redirecionado<br>ao login.</p>
+        <button id="btn-sucesso" class="btn-voltar">VOLTAR</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-esqueciSenha">
+    <div id="esqueci-senha-container" class="esqueci-senha-container">
+      <div id="esqueci-box" class="esqueci-box">
+        <p id="titulo-esqueci" class="titulo-esqueci">Esqueceu a senha?</p>
+
+        <p id="texto-info-esqueci" class="texto-info">
+          Informe o email cadastrado na conta para receber o link de recuperação de senha.
+        </p>
+
+        <form id="form-esqueci" class="esqueci-form">
+          <label id="lbl-email-esqueci" for="email-esqueci">Email:</label>
+          <input type="email" id="email-esqueci" name="email" placeholder="Digite seu email">
+          <button id="btn-esqueci" class="btn-enviar">ENVIAR</button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="body-03" class="body-codigo">
+    <div id="codigo-container" class="codigo-container">
+      <div id="codigo-box" class="codigo-box">
+        <p id="codigo-texto" class="codigo-texto">DIGITE O CoDIGO ENVIADO<br>PARA O SEU EMAIL.</p>
+
+        <div id="codigo-inputs" class="codigo-inputs">
+          <input maxlength="1" type="text" id="inp-01">
+          <input maxlength="1" type="text" id="inp-02">
+          <input maxlength="1" type="text" id="inp-03">
+          <input maxlength="1" type="text" id="inp-04">
+          <input maxlength="1" type="text" id="inp-05">
+        </div>
+
+        <button id="btn-codigo-enviar" class="btn-codigo-enviar">ENVIAR</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-senha">
+    <div id="alterar-senha-container" class="alterar-senha-container">
+      <div id="alterar-senha-box" class="alterar-senha-box">
+
+        <p id="titulo-alterar-senha" class="titulo-alterar-senha">ALTERAR SENHA</p>
+
+        <form id="form-alterar-senha" class="alterar-senha-form">
+          <label id="lbl-nova-senha" for="nova-senha">Digite a nova senha:</label>
+          <input type="password" id="nova-senha" placeholder="************">
+
+          <label id="lbl-confirmar-senha" for="confirmar-senha">Confirme a senha:</label>
+          <input type="password" id="confirmar-senha" placeholder="************">
+
+          <button id="btn-salvar-senha" class="btn-salvar-senha">SALVAR</button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="body-04" class="body-senhaSuce">
+    <div id="senha-sucesso-container" class="senha-sucesso-container">
+      <div id="senha-sucesso-box" class="senha-sucesso-box">
+
+        <p id="senha-sucesso-titulo" class="senha-sucesso-titulo">Sua senha foi <br>alterada com sucesso!</p>
+
+        <p id="senha-sucesso-info" class="senha-sucesso-info">
+          Click para ser redirecionado <br> ao login.
+        </p>
+
+        <button id="btn-voltar-senha" class="btn-voltar-senha">VOLTAR</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="body-home">
+    <div id="home-container" class="home-container">
+
+      <header id="home-header" class="home-header">
+        <img id="home-logo" src="/img/logo-bluephoenix.png" class="home-logo" alt="Logo Blue Phoenix">
+        <img id="home-menu" src="/img/tres-pontos.png" class="home-menu" alt="Menu">
+      </header>
+
+      <img id="home-capa" src="/img/capa-inicio.png" class="home-capa" alt="Imagem de containers">
+
+      <section id="home-section" class="home-section">
+        <h1 id="home-titulo">ENTREGAS DE COMPRAS<br>PARA TODO O <span>BRASIL</span></h1>
+        <p id="home-descricao">Simplificamos sua experiência de<br>compras e entrega</p>
+
+        <div id="home-search-container" class="home-search-container">
+          <input id="home-input" type="text" placeholder="Digite o código do seu pedido">
+          <button id="btn-lupa" class="btn-lupa">🔍</button>
+        </div>
+      </section>
+
+      <footer id="home-footer" class="home-footer"></footer>
+    </div>
+  </div>
+
+  <div id="body-05" class="body-rastre">
+    <div id="rastreamento-container" class="rastreamento-container">
+
+      <header id="rastre-header" class="rastre-header">
+        <img id="rastre-logo" src="/img/logo-bluephoenix.png" class="rastre-logo" alt="Logo Blue Phoenix">
+        <img id="rastre-menu" src="/img/tres-pontos.png" class="rastre-menu" alt="Menu">
+      </header>
+
+      <section id="rastre-content" class="rastre-content">
+        <h1 id="rastre-titulo">RASTREIE SEU PACOTE</h1>
+
+        <p id="rastre-info" class="rastre-info">
+          Acompanhe o status da sua encomenda em tempo real.<br>
+          Basta inserir o código de rastreamento abaixo
+        </p>
+
+        <div id="rastre-card" class="rastre-card">
+          <h2 id="rastre-subtitulo">RASTREAMENTO DE ENCOMENDA</h2>
+          <p id="rastre-descricao">Digite o código de rastreamento fornecido no momento da postagem</p>
+
+          <input id="rastre-input" type="text" placeholder="Digite o código de rastreamento">
+
+          <button id="btn-rastrear" class="rastre-btn">RASTREIE SEU PEDIDO</button>
+        </div>
+      </section>
+
+      <footer id="rastre-footer" class="rastre-footer"></footer>
+    </div>
+  </div>
+
+  <div class="body-resultadoRastre">
+    <div id="resultado-container" class="nao">
+      <div id="resultado-interno" class="rastreamento-container">
+
+        <header id="resultado-header" class="rastre-header">
+          <img id="resultado-logo" src="/img/logo-bluephoenix.png" class="rastre-logo" alt="Logo Blue Phoenix">
+          <img id="resultado-menu" src="/img/tres-pontos.png" class="rastre-menu" alt="Menu">
+        </header>
+
+        <section id="resultado-content" class="resultado-content">
+          <h1 id="resultado-titulo">STATUS DO PEDIDO</h1>
+
+          <div id="resultado-card" class="resultado-card">
+            <h2 id="resultado-status">EM TRÂNSITO</h2>
+            <p id="resultado-desc" class="resultado-desc">Seu pacote está a caminho do endereço de destino.</p>
+
+            <div id="linha-status" class="linha-status">
+
+              <div id="bolinha-1" class="bolinha active"></div>
+              <span id="span-postado">Postado</span>
+
+              <div id="linha-1" class="linha active"></div>
+
+              <div id="bolinha-2" class="bolinha active"></div>
+              <span id="span-centro">Centro de Distribuição</span>
+
+              <div id="linha-2" class="linha"></div>
+
+              <div id="bolinha-3" class="bolinha"></div>
+              <span id="span-entrega">Em entrega</span>
+            </div>
+
+            <div id="resultado-detalhes" class="resultado-detalhes">
+              <p id="resultado-update"><strong>Última atualização:</strong> 21/11/2025 - 14:38</p>
+              <p id="resultado-local"><strong>Local:</strong> São Paulo / SP </p>
+            </div>
+
+            <button id="btn-voltar-inicio" class="btn-voltar">VOLTAR AO INÍCIO</button>
+
+          </div>
+        </section>
+
+        <footer id="resultado-footer" class="rastre-footer"></footer>
+      </div>
+    </div>
+  </div>
+
+  <div id="body-06" class="body-envio">
+    <div class="envio-container">
+
+      <header class="topo-envio">
+        <img class="logo-envio" src="img/logo-bluephoenix.png">
+        <img class="menu-envio" src="img/tres-pontos.png">
+      </header>
+
+      <section>
+        <p class="titulo-envio">ENVIAR PEDIDO</p>
+
+        <form class="form-envio">
+          <label>Nome do destinatário:</label>
+          <input type="text" value="Ana Julia Campos Oliveira">
+
+          <label>Endereço:</label>
+          <input type="text" value="Rua Alameda, 87, São Paulo, SP">
+
+          <label>Peso do pacote:</label>
+          <input type="text" value="180g">
+
+          <label>Observações adicionais:</label>
+          <input type="text" value="Pacote frágil, risco de quebra.">
+
+          <button type="submit">ENVIAR</button>
+        </form>
+      </section>
+
+      <div class="footer-pedido"></div>
+
+    </div>
+  </div>
+
+  <div class="body-sucessoEnvio">
+    <div class="sucesso-envio-container">
+      <div class="envio">
+        <p>SEU PEDIDO FOI<br>ENVIADO COM SUCESSO!</p>
+        <label>Click para ser redirecionado a<br>tela inicial.</label>
+        <button onclick="window.location.href='index.html'">VOLTAR</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="body-perfil">
+    <div class="perfil-container">
+
+      <header class="header-perfil">
+        <img class="perfil-logo" src="img/logo-bluephoenix.png">
+        <img class="perfil-menu" src="img/tres-pontos.png">
+      </header>
+
+      <section class="perfil-section">
+
+        <p class="titulo-perfil">PERFIL</p>
+
+        <div class="perfil-foto-container">
+          <img class="perfil-foto" src="img/ingridy.enc">
+        </div>
+
+        <div class="campo-linha">
+          <label class="campo-label">Nome:</label>
+          <div class="campo-conteudo">Ingridy França</div>
+        </div>
+
+        <div class="campo-linha">
+          <label class="campo-label">email:</label>
+          <div class="campo-conteudo">ingridyfranca585@gmail.com</div>
+        </div>
+
+        <div class="campo-linha">
+          <label class="campo-label">data de nascimento:</label>
+          <div class="campo-conteudo">25/06/2008</div>
+        </div>
+
+        <div class="campo-linha">
+          <label class="campo-label">Senha:</label>
+          <div class="campo-conteudo">************</div>
+
+
+          
+        </div>
+             <button class="Voltar-perfil">Voltar</button>
+       
+
+      </section>
+
+      <footer class="footer-perfil"></footer>
+
+    </div>
+  </div>
+
+  </div>
+
+</body>
+</html>
